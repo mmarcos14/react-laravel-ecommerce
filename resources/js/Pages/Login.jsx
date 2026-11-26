@@ -29,10 +29,10 @@ export const Login = () => {
 
             if (response.status === 200) {
                 await getUser();
-                navigate("/shop");
+                navigate("/");
             }
         } catch (e) {
-            if (e.response?.status === 403) {
+            if (e.response?.status === 401) {
                 setError(e.response.data.message);
             }
         }

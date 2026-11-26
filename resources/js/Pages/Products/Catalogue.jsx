@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "../../ServiceContext/ProviderServiceContext";
 import { DataCatalogue } from "./DataCatalogue";
+import { Catalogue2 } from "./Catalogue2";
+import { Layout } from "../Layout";
 
 export const Catalogue = () => {
     const [Product, setProduct] = useState([]);
@@ -26,14 +28,8 @@ export const Catalogue = () => {
     }, []);
 
     return (
-        <div className="container">
-            <div className="row">
-                <DataCatalogue
-                    Datas={Product}
-                    loading={loading}
-                    refresh={getProducts}
-                />
-            </div>
-        </div>
+    <Layout>
+        <DataCatalogue Datas={Product} loading={loading}/>
+    </Layout>
     );
 };

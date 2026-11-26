@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import { useAuth } from "../../ServiceContext/ProviderServiceContext";
 
@@ -6,28 +7,56 @@ export const userProduct = (categoryId = null) => {
     const [categories, setCategory] = useState([]);
     const [loading, setLoading] = useState(true);
 
-    const { user, FetchAll }=useAuth();
-
-    const load = async () => {
-        try {
-            const response = await FetchAll("product");
-            const resp = await FetchAll("category");
-            const allproducts = response.data.nproducts;
-            const allCategory = resp.data.categoriesdata;
-
-            const filtered = categoryId
-                ? allproducts.filter((p) => p.category_id === categoryId)
-                : allproducts;
-            setProduct(filtered);
-            setCategory(allCategory);
-        } finally {
-            setLoading(false);
-        }
-    };
+    const { FetchAll } = useAuth();
 
     useEffect(() => {
-        load();
-    }, [categoryId]);
+        let isMounted = true;
 
-    return {loading,products,categories}
+        const load = async () => {
+            setLoading(true);
+
+            try {
+                const response = await FetchAll("product");
+                const resp = await FetchAll("category");
+
+                const allproducts = response?.data?.nproducts ?? [];
+                const allCategory = resp?.data?.categoriesdata ?? [];
+
+                const filtered = categoryId !== null && categoryId !== ""
+                    ? allproducts.filter(
+                        (p) => Number(p.category_id) === Number(categoryId)
+                    )
+                    : allproducts;
+
+                if (isMounted) {
+                    setProduct(filtered);
+                    setCategory(allCategory);
+                }
+            } catch (error) {
+                console.error("Erreur lors du chargement des produits :", error);
+
+                if (isMounted) {
+                    setProduct([]);
+                    setCategory([]);
+                }
+            } finally {
+                if (isMounted) {
+                    setLoading(false);
+                }
+            }
+        };
+
+        load();
+
+        return () => {
+            isMounted = false;
+        };
+    }, [categoryId, FetchAll]);
+
+    return {
+        loading,
+        products,
+        categories
+    };
 };
+

@@ -1,28 +1,37 @@
-import { useEffect, useState } from "react"
+import { useEffect, useState } from "react";
 import { useAuth } from "../../ServiceContext/ProviderServiceContext";
 import { DataTableProduct } from "./DataTableProduct";
+import { Layout } from "../Layout";
 
-export const ProductList=()=>{
-    const [Product,setProduct]=useState([]);
-    const {FetchAll,user}=useAuth();
-    const getProducts=async()=>{
-        try{
-            const response=await FetchAll('product');
-           //console.log(response.data.nproducts)
-            setProduct(response.data.nproducts)
+export const ProductList = () => {
+const [Product, setProduct] = useState([]);
 
-        }catch(e){
-         console.log(e)
-        }
+const { FetchAll } = useAuth();
+
+const getProducts = async () => {
+    try {
+        const response = await FetchAll("product");
+        setProduct(response.data.nproducts);
+    } catch (e) {
+        console.log(e);
     }
-    useEffect(()=>{
-       getProducts();
-    },[Product])
-    return(
+};
+
+useEffect(() => {
+    getProducts();
+}, []);
+
+return (
+    <Layout>
         <div className="container">
             <div className="row">
-            <DataTableProduct Datas={Product} refresh={getProducts}/>
+                <DataTableProduct
+                    Datas={Product}
+                    refresh={getProducts}
+                />
             </div>
         </div>
-    )
-}
+    </Layout>
+);
+
+};

@@ -43,4 +43,10 @@ class ProductRepository{
     ]);
 }
 
+
+public function findByCategoryId($id){
+    $product=Product::where('category_id',$id)->get();
+    return response()->json(['status'=>200,'sameCategory'=>$product->fresh('images')]);
+}
+
 }

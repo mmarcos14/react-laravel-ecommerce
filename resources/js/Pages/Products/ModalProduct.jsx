@@ -253,7 +253,7 @@ export const ModalProduct = ({
                         key={item.id}
                         value={item.id}
                       >
-                        {item.name}
+                        {item.name  + '   :' + item.products.length}
                       </option>
                     ))}
 

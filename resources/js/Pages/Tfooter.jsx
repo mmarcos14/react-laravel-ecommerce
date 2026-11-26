@@ -1,121 +1,292 @@
-import { Link } from "react-router-dom"
+import { Link } from "react-router-dom";
 
-  export const Tfooter=()=>{
-  return(
-  <div className="containerr my-5">
-    {/* Footer */}
-    <footer className="text-center text-lg-start text-white" style={{backgroundColor: '#1c2331'}}>
-      {/* Section: Social media */}
-      <section className="d-flex justify-content-between p-4" style={{backgroundColor: '#6351ce'}}>
-        {/* Left */}
-        <div className="me-5">
-          <span>Get connected with us on social networks:</span>
-        </div>
-        {/* Left */}
-        {/* Right */}
+export const Tfooter = () => {
+    return (
         <div>
-          <a href className="text-white me-4">
-            <i className="fab fa-facebook-f" />
-          </a>
-          <a href className="text-white me-4">
-            <i className="fab fa-twitter" />
-          </a>
-          <a href className="text-white me-4">
-            <i className="fab fa-google" />
-          </a>
-          <a href className="text-white me-4">
-            <i className="fab fa-instagram" />
-          </a>
-          <a href className="text-white me-4">
-            <i className="fab fa-linkedin" />
-          </a>
-          <a href className="text-white me-4">
-            <i className="fab fa-github" />
-          </a>
+            <div className="footer-static-middle">
+                <div className="container">
+                    <div className="footer-logo-wrap pt-50 pb-35">
+                        <div className="row">
+                            {/* Begin Footer Logo Area */}
+                            <div className="col-lg-4 col-md-6">
+                                <div className="footer-logo">
+                                    <img
+                                        src="template/images/menu/logo/1.jpg"
+                                        alt="Footer Logo"
+                                    />
+                                    <p className="info">
+                                        We are a team of designers and
+                                        developers that create high quality HTML
+                                        Template &amp; Woocommerce, Shopify
+                                        Theme.
+                                    </p>
+                                </div>
+                                <ul className="des">
+                                    <li>
+                                        <span>Address: </span>
+                                        6688Princess Road, London, Greater
+                                        London BAS 23JK, UK
+                                    </li>
+                                    <li>
+                                        <span>Phone: </span>
+                                        <a href="#">(+123) 123 321 345</a>
+                                    </li>
+                                    <li>
+                                        <span>Email: </span>
+                                        <a href="mailto://info@yourdomain.com">
+                                            info@yourdomain.com
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            {/* Footer Logo Area End Here */}
+                            {/* Begin Footer Block Area */}
+                            <div className="col-lg-2 col-md-3 col-sm-6">
+                                <div className="footer-block">
+                                    <h3 className="footer-block-title">
+                                        Product
+                                    </h3>
+                                    <ul>
+                                        <li>
+                                            <a href="#">Prices drop</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">New products</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">Best sales</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">Contact us</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            {/* Footer Block Area End Here */}
+                            {/* Begin Footer Block Area */}
+                            <div className="col-lg-2 col-md-3 col-sm-6">
+                                <div className="footer-block">
+                                    <h3 className="footer-block-title">
+                                        Our company
+                                    </h3>
+                                    <ul>
+                                        <li>
+                                            <a href="#">Delivery</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">Legal Notice</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">About us</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">Contact us</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            {/* Footer Block Area End Here */}
+                            {/* Begin Footer Block Area */}
+                            <div className="col-lg-4">
+                                <div className="footer-block">
+                                    <h3 className="footer-block-title">
+                                        Follow Us
+                                    </h3>
+                                    <ul className="social-link">
+                                        <li className="twitter">
+                                            <a
+                                                href="https://twitter.com/"
+                                                data-toggle="tooltip"
+                                                target="_blank"
+                                                title="Twitter"
+                                            >
+                                                <i className="fa fa-twitter" />
+                                            </a>
+                                        </li>
+                                        <li className="rss">
+                                            <a
+                                                href="https://rss.com/"
+                                                data-toggle="tooltip"
+                                                target="_blank"
+                                                title="RSS"
+                                            >
+                                                <i className="fa fa-rss" />
+                                            </a>
+                                        </li>
+                                        <li className="google-plus">
+                                            <a
+                                                href="https://www.plus.google.com/discover"
+                                                data-toggle="tooltip"
+                                                target="_blank"
+                                                title="Google +"
+                                            >
+                                                <i className="fa fa-google-plus" />
+                                            </a>
+                                        </li>
+                                        <li className="facebook">
+                                            <a
+                                                href="https://www.facebook.com/"
+                                                data-toggle="tooltip"
+                                                target="_blank"
+                                                title="Facebook"
+                                            >
+                                                <i className="fa fa-facebook" />
+                                            </a>
+                                        </li>
+                                        <li className="youtube">
+                                            <a
+                                                href="https://www.youtube.com/"
+                                                data-toggle="tooltip"
+                                                target="_blank"
+                                                title="Youtube"
+                                            >
+                                                <i className="fa fa-youtube" />
+                                            </a>
+                                        </li>
+                                        <li className="instagram">
+                                            <a
+                                                href="https://www.instagram.com/"
+                                                data-toggle="tooltip"
+                                                target="_blank"
+                                                title="Instagram"
+                                            >
+                                                <i className="fa fa-instagram" />
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                {/* Begin Footer Newsletter Area */}
+                                <div className="footer-newsletter">
+                                    <h4>Sign up to newsletter</h4>
+                                    <form
+                                        action="#"
+                                        method="post"
+                                        id="mc-embedded-subscribe-form"
+                                        name="mc-embedded-subscribe-form"
+                                        className="footer-subscribe-form validate"
+                                        target="_blank"
+                                        noValidate
+                                    >
+                                        <div id="mc_embed_signup_scroll">
+                                            <div
+                                                id="mc-form"
+                                                className="mc-form subscribe-form form-group"
+                                            >
+                                                <input
+                                                    id="mc-email"
+                                                    type="email"
+                                                    autoComplete="off"
+                                                    placeholder="Enter your email"
+                                                />
+                                                <button
+                                                    className="btn"
+                                                    id="mc-submit"
+                                                >
+                                                    Subscribe
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                                {/* Footer Newsletter Area End Here */}
+                            </div>
+                            {/* Footer Block Area End Here */}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {/* Footer Static Middle Area End Here */}
+            {/* Begin Footer Static Bottom Area */}
+            <div className="footer-static-bottom pt-55 pb-55">
+                <div className="container">
+                    <div className="row">
+                        <div className="col-lg-12">
+                            {/* Begin Footer Links Area */}
+                            <div className="footer-links">
+                                <ul>
+                                    <li>
+                                        <a href="#">Online Shopping</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Promotions</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">My Orders</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Help</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Customer Service</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Support</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Most Populars</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">New Arrivals</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Special Products</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Manufacturers</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Our Stores</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Shipping</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Payments</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Warantee</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Refunds</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Checkout</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Discount</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Refunds</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Policy Shipping</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            {/* Footer Links Area End Here */}
+                            {/* Begin Footer Payment Area */}
+                            <div className="copyright text-center">
+                                <a href="#">
+                                    <img src="images/payment/1.png" alt />
+                                </a>
+                            </div>
+                            {/* Footer Payment Area End Here */}
+                            {/* Begin Copyright Area */}
+                            <div className="copyright text-center pt-25">
+                                <span>
+                                    <a
+                                        target="_blank"
+                                        href="https://www.templateshub.net"
+                                    >
+                                        Templates Hub
+                                    </a>
+                                </span>
+                            </div>
+                            {/* Copyright Area End Here */}
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        {/* Right */}
-      </section>
-      {/* Section: Social media */}
-      {/* Section: Links  */}
-      <section className>
-        <div className="container text-center text-md-start mt-5">
-          {/* Grid row */}
-          <div className="row mt-3">
-            {/* Grid column */}
-            <div className="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
-              {/* Content */}
-              <h6 className="text-uppercase fw-bold">Company name</h6>
-              <hr className="mb-4 mt-0 d-inline-block mx-auto" style={{width: 60, backgroundColor: '#7c4dff', height: 2}} />
-              <p>
-                Here you can use rows and columns to organize your footer
-                content. Lorem ipsum dolor sit amet, consectetur adipisicing
-                elit.
-              </p>
-            </div>
-            {/* Grid column */}
-            {/* Grid column */}
-            <div className="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
-              {/* Links */}
-              <h6 className="text-uppercase fw-bold">Products</h6>
-              <hr className="mb-4 mt-0 d-inline-block mx-auto" style={{width: 60, backgroundColor: '#7c4dff', height: 2}} />
-              <p>
-                <Link href="#!" to={'/'} className="text-white">Home</Link>
-              </p>
-              <p>
-                <a href="#!" className="text-white">MDWordPress</a>
-              </p>
-              <p>
-                <a href="#!" className="text-white">BrandFlow</a>
-              </p>
-              <p>
-                <a href="#!" className="text-white">Bootstrap Angular</a>
-              </p>
-            </div>
-            {/* Grid column */}
-            {/* Grid column */}
-            <div className="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
-              {/* Links */}
-              <h6 className="text-uppercase fw-bold">Useful links</h6>
-              <hr className="mb-4 mt-0 d-inline-block mx-auto" style={{width: 60, backgroundColor: '#7c4dff', height: 2}} />
-              <p>
-                <a href="#!" className="text-white">Your Account</a>
-              </p>
-              <p>
-                <a href="#!" className="text-white">Become an Affiliate</a>
-              </p>
-              <p>
-                <a href="#!" className="text-white">Shipping Rates</a>
-              </p>
-              <p>
-                <a href="#!" className="text-white">Help</a>
-              </p>
-            </div>
-            {/* Grid column */}
-            {/* Grid column */}
-            <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
-              {/* Links */}
-              <h6 className="text-uppercase fw-bold">Contact</h6>
-              <hr className="mb-4 mt-0 d-inline-block mx-auto" style={{width: 60, backgroundColor: '#7c4dff', height: 2}} />
-              <p><i className="fas fa-home mr-3" /> New York, NY 10012, US</p>
-              <p><i className="fas fa-envelope mr-3" /> info@example.com</p>
-              <p><i className="fas fa-phone mr-3" /> + 01 234 567 88</p>
-              <p><i className="fas fa-print mr-3" /> + 01 234 567 89</p>
-            </div>
-            {/* Grid column */}
-          </div>
-          {/* Grid row */}
-        </div>
-      </section>
-      {/* Section: Links  */}
-      {/* Copyright */}
-      <div className="text-center p-3" style={{backgroundColor: 'rgba(0, 0, 0, 0.2)'}}>
-        © 2020 Copyright:
-        <a className="text-white" href="https://mdbootstrap.com/">MDBootstrap.com</a>
-      </div>
-      {/* Copyright */}
-    </footer>
-    {/* Footer */}
-  </div>
-  )
-  
-  }
+    );
+};

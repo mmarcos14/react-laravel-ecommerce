@@ -97,24 +97,11 @@ class UserController extends Controller
         //
     }
     public function login(Request $request){
-     if(!$request->email || !$request->password){
-        return response()->json(['message'=>'email and password required'],422);
-     }
-
-     $success =Auth::attempt([
-        'email'=>$request->email,
-        'password'=>$request->password
-     ]);
-
-     if(!$success){
-        return response()->json(['message'=>'credentials invalid'],403);
-
-     }
-      $request->session()->regenerate();
-
-        return response()->json(['message'=>'everything good'],200);
+    return  $this->userService->login($request);
 
     }
+
+  
 
     public function getUser(){
         $user=Auth::user()->load('adresse');

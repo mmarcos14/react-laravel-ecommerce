@@ -12,7 +12,7 @@ export const ProviderServiceContext = ({ children }) => {
         window.location.hostname === "127.0.0.1" ||
         window.location.hostname === "localhost";
 
-    const BASE_URL = islocal ? "http://127.0.0.1:8000" : "https://ton-site.com";
+    const BASE_URL = islocal ? "http://127.0.0.1:8000" : "https://shopambroise.shop";
 
     //  AXIOS INSTANCE
     const api = axios.create({
@@ -101,7 +101,8 @@ export const ProviderServiceContext = ({ children }) => {
                 logout,
                 getCsrfCookie,
                 getUser,
-                OneDetails
+                OneDetails,
+                BASE_URL 
             }}
         >
             {children}

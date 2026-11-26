@@ -3,6 +3,7 @@
 namespace App\Repositories;
 
 use App\Models\User;
+use Illuminate\Support\Facades\Auth;
 
 class UserRepository
 {
@@ -14,6 +15,18 @@ class UserRepository
     public function findByEmail(string $email)
     {
         return User::where('email', $email)->first();
+    }
+
+
+    public function login(array $data){
+      if(!Auth::attempt($data)){
+        return null;
+      }
+
+      request()->session()->regenerate();
+
+      return User::with('adresse')->find(Auth::id());
+       
     }
 
     public function findById(int $id)

@@ -5,6 +5,7 @@ namespace App\Services;
 use App\Models\ImageProduct;
 use App\Models\Product;
 use App\Repositories\ProductRepository;
+use Illuminate\Support\Facades\Request;
 
 class ProductService{
     protected $productrepository;
@@ -122,6 +123,8 @@ public function uploadImage($request, $path = "uploads/products")
     }
 }
 
-
+public function SameCategoryProduct(Request $request,$id){
+    return $this->productrepository->findByCategoryId($id);
+}
 
 }

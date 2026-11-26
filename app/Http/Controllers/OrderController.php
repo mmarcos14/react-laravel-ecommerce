@@ -79,9 +79,12 @@ class OrderController extends Controller
             $total,
             $user
         );
+       
 
         //  4. ADDRESS
-        $this->userService->AddAdress($request->form);
+        $this->userService->AddAdress($request->form,$order);
+        //dd($request->form2);
+        $this->userService->DeliveryAdress($request->form2,$order);
 
         // 5. ORDER ITEMS
         $this->orderService->itemorder(

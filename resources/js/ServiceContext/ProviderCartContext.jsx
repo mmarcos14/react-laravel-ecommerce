@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState } from "react";
+import { toast } from "react-toastify";
 
 const CartContext = createContext();
 
@@ -19,7 +20,7 @@ export const ProviderCartContext = ({ children }) => {
     );
 
     if (verify) {
-      alert("This product is already in cart");
+      toast.warning("This product is already in cart")
       return;
     }
 
@@ -36,6 +37,7 @@ export const ProviderCartContext = ({ children }) => {
         },
       ],
     }));
+       toast.success("This product has been added in cart")
   };
 
   const removeCart = (id) => {
@@ -65,6 +67,25 @@ const incrementCart=(id)=>{
       ),
     }));
   };
+
+
+  const incrementCart2 = (id) => {
+  setCart(prev => {
+    const newProducts = [...prev.product]; // copie de la liste
+
+    const index = newProducts.findIndex(item => item.product_id === id);
+
+    if (index !== -1) {
+      newProducts[index] = {
+        ...newProducts[index],
+        qt: Math.min(Number(newProducts[index].qt || 0) + 1, 4)
+      };
+    }
+
+    return { ...prev, product: newProducts };
+  });
+};
+
 
   return (
     <CartContext.Provider

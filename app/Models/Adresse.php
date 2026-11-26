@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class Adresse extends Model
 {
     protected $table="adresses";
-    protected $fillable = ['user_id','adress','city','country','zip'];
+    protected $fillable = ['user_id','adress','city','country','zip','order_id','name','lastname','phone'];
 
     public function user()
     {
